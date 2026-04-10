@@ -1,0 +1,12 @@
+<div class="card" [ngClass]="status" (click)="toggle()">
+  <h3>{{ stock.stockName }}</h3>
+
+  <p>Price: {{ stock.stockPrice }}</p>
+  <p>High: {{ stock.stockHigh }}</p>
+  <p>Low: {{ stock.stockLow }}</p>
+
+  <div class="desktop">
+    <p>52W High: {{ stock.stockWeek52High }}</p>
+    <p>52W Low: {{ stock.stockWeek52Low }}</p>
+  </div>
+</div>
